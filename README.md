@@ -1,6 +1,6 @@
 # Interactive operating model guide
 
-### [Open the guide online](https://debashish-patra.github.io/operating-model/)
+### [Open the guide online](https://debashish-patra.github.io/Operating-Model/)
 
 It opens in any browser, on a computer or a phone. There is nothing to download or install.
 
