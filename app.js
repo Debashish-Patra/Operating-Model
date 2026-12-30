@@ -30,7 +30,7 @@ function home() {
   return `<section class="field"><div class="wrap"><h1>Operating model guide</h1><p>How an organization runs day to day to deliver its strategy. Tap a block to see its decisions.</p>
   <div class="map"><div class="drv">Business strategy</div><div class="drv">Function strategy</div><div class="drv">IT strategy</div><div class="arrow" aria-hidden="true">↓</div>${BLOCKS.map(tile).join('')}</div></div></section>
   <div class="wrap"><div class="tools">${link('place','<b>Place an activity</b><span>Four questions show where a piece of work belongs.</span>')}${link('phases','<b>Project phases</b><span>Seven steps, each with a question to pass.</span>')}${link('decisions','<b>My decisions</b><span>Your choices, and warnings when they clash.</span>')}</div>
-  <div class="find"><label for="find">Find a decision or option</label><input id="find" type="search" autocomplete="off" placeholder="For example: outsourcing, layers, cloud" value="${esc(ui.find)}"><div class="hits" id="hits">${hits()}</div></div><p class="soft" style="margin-top:22px">Need the full explanation? <a href="https://claude.ai/artifact/MpgfowFuEG35GbKUfjppiJ">Open the detailed guide</a></p></div>`;
+  <div class="find"><label for="find">Find a decision or option</label><input id="find" type="search" autocomplete="off" placeholder="For example: outsourcing, layers, cloud" value="${esc(ui.find)}"><div class="hits" id="hits">${hits()}</div></div></div>`;
 }
 function hits() {
   const q = ui.find.trim().toLowerCase(); if (q.length < 2) return '';
